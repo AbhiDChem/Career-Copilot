@@ -1,0 +1,26 @@
+[
+  {
+    "source": "sample",
+    "company": "Micron",
+    "role": "Process Development Engineer",
+    "location": "Singapore",
+    "url": "https://example.com/jobs/micron-process-development-engineer",
+    "description": "Support semiconductor process development, process optimization, data analysis, materials characterization, and manufacturing improvement in Singapore."
+  },
+  {
+    "source": "sample",
+    "company": "Neste",
+    "role": "Research Engineer, Sustainability",
+    "location": "Singapore",
+    "url": "https://example.com/jobs/neste-research-engineer-sustainability",
+    "description": "Work on sustainability research, carbon reduction, process engineering, laboratory experimentation, and technical communication for low-carbon solutions."
+  },
+  {
+    "source": "sample",
+    "company": "A*STAR",
+    "role": "Research Scientist, Materials",
+    "location": "Singapore",
+    "url": "https://example.com/jobs/astar-research-scientist-materials",
+    "description": "Lead materials research, characterization, literature review, experimental design, data interpretation, and collaboration with industry and academic teams."
+  }
+]
